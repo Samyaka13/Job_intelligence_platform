@@ -2,9 +2,11 @@ package com.samyak.job_intelligence.company.domain;
 
 import com.samyak.job_intelligence.common.persistence.AuditableEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
 
 import java.time.Instant;
 
+@Getter
 @Entity
 @Table(name = "companies")
 public class Company extends AuditableEntity {
@@ -28,22 +30,6 @@ public class Company extends AuditableEntity {
         this.canonicalName = canonicalName;
         this.displayName = displayName;
         this.websiteUrl = websiteUrl;
-    }
-
-    public Long getId(){
-        return id;
-    }
-
-    public String getCanonicalName() {
-        return canonicalName;
-    }
-
-    public String getDisplayName() {
-        return displayName;
-    }
-
-    public String getWebsiteUrl() {
-        return websiteUrl;
     }
 
 }
